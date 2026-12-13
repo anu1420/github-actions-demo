@@ -1,0 +1,21 @@
+
+name: Dev Branch Workflow
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  dev-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Welcome to Dev Branch"
+
+      - name: Check Branch
+        run: echo "Workflow running on dev branch"
+
+      - name: Check Linux
+        run: uname -a
