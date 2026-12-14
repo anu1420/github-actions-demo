@@ -1,0 +1,21 @@
+
+name: My CI Pipeline
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download Repository Code
+        uses: actions/checkout@v4
+
+      - name: Check Files
+        run: ls -la
+
+      - name: Check HTML File
+        run: test -f index.html
+
+      - name: Display Success
+        run: echo "CI Pipeline Successfully Completed"
