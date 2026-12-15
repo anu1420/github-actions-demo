@@ -1,0 +1,22 @@
+
+name: GitHub Checkout
+
+on:
+  workflow_dispatch:
+
+jobs:
+  checkout:
+    runs-on: self-hosted
+
+    steps:
+      - name: Download Repository
+        uses: actions/checkout@v4
+
+      - name: Check Files
+        run: ls -la
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: Read README
+        run: cat README.md
